@@ -1,0 +1,6 @@
+{
+  "name": "DelatShop",
+  "description": "Gestion de Stock, Facturation et Système POS Multi-Boutiques",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
